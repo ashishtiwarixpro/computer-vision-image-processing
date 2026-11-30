@@ -1,4 +1,4 @@
-# Computer Vision Unit II Programming Assignment
+# Computer Vision
 
 Name: Ashish Tiwari |
 Enrollment Number: 2402309021 |
